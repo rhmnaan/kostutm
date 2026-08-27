@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏠 Kost UTM
 
-## Getting Started
+**Kost UTM** adalah platform informasi kost di sekitar **Universitas Trunojoyo Madura (UTM)** yang dikembangkan untuk membantu mahasiswa menemukan tempat tinggal yang sesuai dengan kebutuhan, lokasi, fasilitas, dan anggaran mereka.
 
-First, run the development server:
+Project ini dibangun menggunakan **Next.js** dan saat ini masih dalam **tahap pengembangan**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Teknologi
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Next.js** — Framework utama untuk pengembangan website
+- **React** — Library untuk membangun antarmuka pengguna
+- **TypeScript** — Menambahkan type safety pada pengembangan aplikasi
+- **Tailwind CSS** — Framework CSS untuk membangun tampilan yang responsif
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📌 Fitur
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Beberapa fitur yang sedang dikembangkan dalam project **Kost UTM**:
 
-## Learn More
+- 🏠 Informasi kost di sekitar UTM
+- 🔎 Pencarian kost
+- 🎯 Filter berdasarkan kebutuhan pengguna
+- 📋 Daftar dan detail kost
+- 💰 Informasi harga kost
+- 🛏️ Informasi fasilitas kost
+- 📍 Informasi lokasi kost
+- 📞 Informasi kontak pemilik kost
 
-To learn more about Next.js, take a look at the following resources:
+## 🎯 Tujuan
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Kost UTM bertujuan untuk menyediakan **pusat informasi kost di sekitar Universitas Trunojoyo Madura** yang mudah diakses oleh mahasiswa.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Dengan adanya platform ini, mahasiswa diharapkan dapat membandingkan berbagai pilihan kost berdasarkan **lokasi, harga, fasilitas, dan informasi lainnya** sebelum menentukan tempat tinggal.
 
-## Deploy on Vercel
+## 🚧 Status Project
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Kost UTM saat ini masih dalam tahap pengembangan.**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Pengembangan akan terus dilakukan untuk menambahkan fitur baru, meningkatkan pengalaman pengguna, serta menyempurnakan tampilan dan fungsionalitas website.
+
+> **Development Status:** 🟡 In Progress
+
+## 👨‍💻 Developer
+
+**Rohman Maulana**
+
+Mahasiswa **Teknik Informatika**  
+**Universitas Trunojoyo Madura**
+
+---
+
+© 2026 **Kost UTM** — Universitas Trunojoyo Madura
